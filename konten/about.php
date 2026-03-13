@@ -1,0 +1,88 @@
+<!-- Page Header Start -->
+<div class="container-fluid mb-5 wow fadeIn" data-wow-delay="0.1s" style="margin-top: 125px;">
+        <div class="container">
+            <h1 class="display-3 mb-3 animated slideInDown">Tenang Shu.com</h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+<!-- About Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                <div class="about-img position-relative overflow-hidden p-5 pe-0">
+                    <img class="img-fluid w-100" src="img/fotoberanda.jpg">
+                </div>
+            </div>
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                <h1 class="display-5 mb-4">Belanja Buku dengan Aman dan Nyaman!</h1>
+                <p class="mb-4">Kami berkomitmen untuk memberikan layanan terbaik dengan sistem pembayaran yang aman, pengiriman cepat, dan jaminan kepuasan pelanggan.</p>
+                <p><i class="fa fa-check text-primary me-3"></i>Layanan Pelanggan Siap Membantu Anda 24/7!</p>
+                <p><i class="fa fa-check text-primary me-3"></i>Jaminan 100% Buku Asli dan Berkualitas!</p>
+                <p><i class="fa fa-check text-primary me-3"></i>Komitmen Kami adalah Kepuasan Anda!</p>
+                <a class="btn btn-primary rounded-pill py-3 px-5 mt-3" href="">Lebih Lengkap</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+
+<!-- Feature Start -->
+<div class="container-fluid bg-light bg-icon my-5 py-6">
+    <div class="container">
+        <div class="section-header text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+            <h1 class="display-5 mb-3">Service Kami</h1>
+            <p>Kami menyediakan berbagai fitur seperti genre buku, mulai dari fiksi, nonfiksi, buku anak, hingga literatur langka, dengan stok terbaru yang selalu diperbarui.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="bg-white text-center h-100 p-4 p-xl-5">
+                    <img class="img-fluid mb-4" src="img/iconberanda.jpg" alt="">
+                    <h4 class="mb-3">Pengiriman Cepat & Aman</h4>
+                    <p class="mb-4">Kerjasama dengan layanan ekspedisi terpercaya memastikan pesanan Anda tiba tepat waktu dan dalam kondisi sempurna.</p>
+                    <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="">  Selengkapnya</a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="bg-white text-center h-100 p-4 p-xl-5">
+                    <img class="img-fluid mb-4" src="img/iconberanda2.jpg" alt="">
+                    <h4 class="mb-3">Sistem Pembayaran Aman</h4>
+                    <p class="mb-4">Nikmati berbagai metode pembayaran, mulai dari transfer bank, e-wallet, hingga kartu kredit, dengan perlindungan keamanan yang terjamin.</p>
+                    <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="">Selengkapnya</a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="bg-white text-center h-100 p-4 p-xl-5">
+                    <img class="img-fluid mb-4" src="img/iconberanda3.jpg" alt="">
+                    <h4 class="mb-3">Layanan Pelanggan 24/7</h4>
+                    <p class="mb-4">Punya pertanyaan? Tim kami siap membantu Anda kapan saja. Hubungi kami dengan mudah melalui chat, email, atau telepon.</p>
+                    <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="">Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Feature End -->
+
+
+
+<!-- Firm Visit Start -->
+<div class="container-fluid bg-primary bg-icon mt-5 py-6">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-md-7 wow fadeIn" data-wow-delay="0.1s">
+                <h1 class="display-5 text-white mb-3">Lihat Tentang Kami</h1>
+                <p class="text-white mb-0">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos.</p>
+            </div>
+            <div class="col-md-5 text-md-end wow fadeIn" data-wow-delay="0.5s">
+                <a class="btn btn-lg btn-secondary rounded-pill py-3 px-5" href="">Visit Now</a>
+            </div>
+        </div>
+    </div>
+</div>
